@@ -1,0 +1,75 @@
+# ============================================================
+# LAIFO — Requirements
+# ============================================================
+#
+# INSTALL (CPU — works on any machine):
+#   pip install -r requirements.txt
+#
+# INSTALL (GPU — NVIDIA RTX/GTX with CUDA):
+#   pip install -r requirements-gpu.txt
+#
+# ============================================================
+
+# ── UI ──────────────────────────────────────────────────────
+streamlit>=1.32.0
+
+# ── File reading ─────────────────────────────────────────────
+pymupdf
+python-docx
+python-pptx
+openpyxl
+pandas
+
+# ── AI / LLM ─────────────────────────────────────────────────
+# Ollama install: https://ollama.com
+# Models to pull:
+#   ollama pull llama3.2
+#   ollama pull qwen3.5:9b
+#   ollama pull nomic-embed-text
+ollama
+
+# ── RAG ──────────────────────────────────────────────────────
+chromadb
+nltk
+
+# ── File monitoring ──────────────────────────────────────────
+watchdog
+
+# ── STT ──────────────────────────────────────────────────────
+faster-whisper
+
+# ── TTS ──────────────────────────────────────────────────────
+# Kokoro-82M — fast, lightweight, CPU-friendly
+# No VRAM needed — runs alongside Ollama without conflicts
+kokoro-onnx              # Kokoro TTS engine
+soundfile                # Audio file I/O
+
+# ── Wake word ────────────────────────────────────────────────
+openwakeword
+
+# ── Audio ────────────────────────────────────────────────────
+# Windows users: if pyaudio fails run:
+#   pip install pipwin && pipwin install pyaudio
+pyaudio
+numpy
+
+# ── Utilities ────────────────────────────────────────────────
+pyfiglet
+
+# ── GPU Driver ────────────────────────────────────────────────
+# torch                    # CPU-only by default
+# For NVIDIA GPU (CUDA 12.1), replace the line above with:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu121
+#   pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+# For CUDA 11.8:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu118
+
+
+torchinfo
+torchmetrics
+pronouncing
+audiomentations
+torch_audiomentations
+speechbrain
+mutagen
+acoustics
